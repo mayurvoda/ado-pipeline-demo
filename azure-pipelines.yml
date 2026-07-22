@@ -1,0 +1,12 @@
+trigger:
+- main
+
+pool:
+  vmImage: ubuntu-latest
+
+steps:
+
+- script: |
+    echo "Hello Mayur!"
+    echo "Azure DevOps Pipeline is running successfully."
+  displayName: 'Hello World'
